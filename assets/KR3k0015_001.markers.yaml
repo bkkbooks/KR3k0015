@@ -25,7 +25,6 @@ markers:
   - {type: punctuation, offset: 6, content: 《, id: KR3k0015_CHANT_001-bkkpn2}
   - {type: variant, offset: 7, length: 4, content: 賓錄十四, WYG: 賔録}
   - {type: variant, offset: 7, length: 4, content: 賓錄十四, krp: 賔録}
-  - {type: substitution, offset: 8, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 9, content: 》, id: KR3k0015_CHANT_001-bkkpn3}
   - {type: variant, offset: 12, length: 0, content: '', WYG: 一}
   - {type: variant, offset: 12, length: 0, content: '', krp: 一}
@@ -99,7 +98,6 @@ markers:
   - {type: punctuation, offset: 59, content: 》, id: KR3k0015_CHANT_001-bkkpn17}
   - {type: punctuation, offset: 59, content: 、, id: KR3k0015_CHANT_001-bkkpn18}
   - {type: punctuation, offset: 59, content: 《, id: KR3k0015_CHANT_001-bkkpn19}
-  - {type: substitution, offset: 63, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 64, content: 》, id: KR3k0015_CHANT_001-bkkpn20}
   - {type: punctuation, offset: 64, content: 、, id: KR3k0015_CHANT_001-bkkpn21}
   - {type: punctuation, offset: 64, content: 《, id: KR3k0015_CHANT_001-bkkpn22}
@@ -110,21 +108,17 @@ markers:
   - {type: variant, offset: 72, length: 82, content: 博洽之士也是書見于晁公武讀書志者稱異號錄二十卷而陳振孫書錄解題則題作實賓錄謂永易所撰蜀人句龍材校正文彪增廣凡本書三十卷後集三十卷宋史藝文志又分實賓錄異號錄各三十卷皆, krp: 贈太尉時杜牧}
   - {type: punctuation, offset: 77, content: 。, id: KR3k0015_CHANT_001-bkkpn25}
   - {type: 'tls:seg', offset: 77, content: '', id: KR3k0015_CHANT_001-1a.12}
-  - {type: substitution, offset: 81, original: 晁, replacement: 朝, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3483}}
   - {type: punctuation, offset: 84, content: 《, id: KR3k0015_CHANT_001-bkkpn26}
   - {type: punctuation, offset: 87, content: 》, id: KR3k0015_CHANT_001-bkkpn27}
   - {type: punctuation, offset: 88, content: ，, id: KR3k0015_CHANT_001-bkkpn28}
   - {type: 'tls:seg', offset: 88, content: '', id: KR3k0015_CHANT_001-1a.13}
   - {type: punctuation, offset: 89, content: 《, id: KR3k0015_CHANT_001-bkkpn29}
-  - {type: substitution, offset: 91, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 92, content: 》, id: KR3k0015_CHANT_001-bkkpn30}
   - {type: punctuation, offset: 95, content: 。, id: KR3k0015_CHANT_001-bkkpn31}
   - {type: 'tls:seg', offset: 95, content: '', id: KR3k0015_CHANT_001-1a.14}
   - {type: punctuation, offset: 99, content: 《, id: KR3k0015_CHANT_001-bkkpn32}
-  - {type: substitution, offset: 100, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 103, content: 》, id: KR3k0015_CHANT_001-bkkpn33}
   - {type: punctuation, offset: 106, content: 《, id: KR3k0015_CHANT_001-bkkpn34}
-  - {type: substitution, offset: 108, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 109, content: 》, id: KR3k0015_CHANT_001-bkkpn35}
   - {type: punctuation, offset: 109, content: ，, id: KR3k0015_CHANT_001-bkkpn36}
   - {type: 'tls:seg', offset: 109, content: '', id: KR3k0015_CHANT_001-1a.15}
@@ -144,11 +138,9 @@ markers:
   - {type: punctuation, offset: 138, content: ‧, id: KR3k0015_CHANT_001-bkkpn45}
   - {type: punctuation, offset: 141, content: 》, id: KR3k0015_CHANT_001-bkkpn46}
   - {type: punctuation, offset: 143, content: 《, id: KR3k0015_CHANT_001-bkkpn47}
-  - {type: substitution, offset: 145, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 146, content: 》, id: KR3k0015_CHANT_001-bkkpn48}
   - {type: punctuation, offset: 146, content: 、, id: KR3k0015_CHANT_001-bkkpn49}
   - {type: punctuation, offset: 146, content: 《, id: KR3k0015_CHANT_001-bkkpn50}
-  - {type: substitution, offset: 148, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 149, content: 》, id: KR3k0015_CHANT_001-bkkpn51}
   - {type: punctuation, offset: 153, content: ，, id: KR3k0015_CHANT_001-bkkpn52}
   - {type: 'tls:seg', offset: 153, content: '', id: KR3k0015_CHANT_001-1a.21}
@@ -161,7 +153,6 @@ markers:
   - {type: variant, offset: 161, length: 25, content: 紀載頗舛錯不合今以其說互相參証疑陳氏所稱本書乃永易, krp: 呼小太尉國號大凉公半夜龍驤去中}
   - {type: punctuation, offset: 168, content: 。, id: KR3k0015_CHANT_001-bkkpn54}
   - {type: 'tls:seg', offset: 168, content: '', id: KR3k0015_CHANT_001-1a.23}
-  - {type: substitution, offset: 175, original: 証, replacement: 證, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3863}}
   - {type: punctuation, offset: 176, content: ，, id: KR3k0015_CHANT_001-bkkpn55}
   - {type: 'tls:seg', offset: 176, content: '', id: KR3k0015_CHANT_001-1a.24}
   - {type: variant, offset: 187, length: 42, content: 撰本名異號錄陳氏所稱後集即文彪所續始取名為實賓之義併本書改題今名宋志蓋誤分為兩書而晁, WYG: 虎穴空隴西兵十萬嗣子握琱弓註愬與弟聽皆封凉國}
@@ -169,7 +160,6 @@ markers:
   - {type: punctuation, offset: 189, content: ，, id: KR3k0015_CHANT_001-bkkpn56}
   - {type: 'tls:seg', offset: 189, content: '', id: KR3k0015_CHANT_001-1a.25}
   - {type: punctuation, offset: 190, content: 《, id: KR3k0015_CHANT_001-bkkpn57}
-  - {type: substitution, offset: 192, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 193, content: 》, id: KR3k0015_CHANT_001-bkkpn58}
   - {type: punctuation, offset: 193, content: ，, id: KR3k0015_CHANT_001-bkkpn59}
   - {type: 'tls:seg', offset: 193, content: '', id: KR3k0015_CHANT_001-1a.26}
@@ -187,7 +177,6 @@ markers:
   - {type: punctuation, offset: 221, content: 》, id: KR3k0015_CHANT_001-bkkpn68}
   - {type: punctuation, offset: 227, content: ，, id: KR3k0015_CHANT_001-bkkpn69}
   - {type: 'tls:seg', offset: 227, content: '', id: KR3k0015_CHANT_001-1a.30}
-  - {type: substitution, offset: 228, original: 晁, replacement: 朝, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3483}}
   - {type: variant, offset: 230, length: 11, content: 武所見則為未經增廣之本, WYG: ''}
   - {type: variant, offset: 230, length: 11, content: 武所見則為未經增廣之本, krp: ''}
   - {type: punctuation, offset: 241, content: ，, id: KR3k0015_CHANT_001-bkkpn70}
@@ -195,7 +184,6 @@ markers:
   - {type: variant, offset: 242, length: 6, content: 尚題為異號錄, WYG: 曰大凉公}
   - {type: variant, offset: 242, length: 6, content: 尚題為異號錄, krp: 曰大凉公}
   - {type: punctuation, offset: 245, content: 《, id: KR3k0015_CHANT_001-bkkpn71}
-  - {type: substitution, offset: 247, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 248, content: 》, id: KR3k0015_CHANT_001-bkkpn72}
   - {type: punctuation, offset: 249, content: 。, id: KR3k0015_CHANT_001-bkkpn73}
   - {type: 'tls:seg', offset: 249, content: '', id: KR3k0015_CHANT_001-1a.32}
@@ -221,7 +209,6 @@ markers:
   - {type: 'tls:seg', offset: 293, content: '', id: KR3k0015_CHANT_001-1a.39}
   - {type: punctuation, offset: 295, content: 《, id: KR3k0015_CHANT_001-bkkpn85}
   - {type: punctuation, offset: 299, content: 》, id: KR3k0015_CHANT_001-bkkpn86}
-  - {type: substitution, offset: 299, original: 蒐, replacement: 搜, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1194}}
   - {type: punctuation, offset: 301, content: ，, id: KR3k0015_CHANT_001-bkkpn87}
   - {type: 'tls:seg', offset: 301, content: '', id: KR3k0015_CHANT_001-1a.40}
   - {type: punctuation, offset: 307, content: ，, id: KR3k0015_CHANT_001-bkkpn88}
@@ -238,7 +225,6 @@ markers:
   - {type: 'tls:seg', offset: 343, content: '', id: KR3k0015_CHANT_001-1a.45}
   - {type: punctuation, offset: 348, content: ，, id: KR3k0015_CHANT_001-bkkpn95}
   - {type: 'tls:seg', offset: 348, content: '', id: KR3k0015_CHANT_001-1a.46}
-  - {type: substitution, offset: 351, original: 複, replacement: 復, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3873}}
   - {type: punctuation, offset: 352, content: ，, id: KR3k0015_CHANT_001-bkkpn96}
   - {type: 'tls:seg', offset: 352, content: '', id: KR3k0015_CHANT_001-1a.47}
   - {type: punctuation, offset: 356, content: ，, id: KR3k0015_CHANT_001-bkkpn97}
@@ -248,12 +234,10 @@ markers:
   - {type: punctuation, offset: 367, content: ，, id: KR3k0015_CHANT_001-bkkpn99}
   - {type: 'tls:seg', offset: 367, content: '', id: KR3k0015_CHANT_001-1a.50}
   - {type: punctuation, offset: 369, content: 《, id: KR3k0015_CHANT_001-bkkpn100}
-  - {type: substitution, offset: 370, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 373, content: 》, id: KR3k0015_CHANT_001-bkkpn101}
   - {type: punctuation, offset: 373, content: ，, id: KR3k0015_CHANT_001-bkkpn102}
   - {type: 'tls:seg', offset: 373, content: '', id: KR3k0015_CHANT_001-1a.51}
   - {type: punctuation, offset: 376, content: 《, id: KR3k0015_CHANT_001-bkkpn103}
-  - {type: substitution, offset: 378, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 379, content: 》, id: KR3k0015_CHANT_001-bkkpn104}
   - {type: punctuation, offset: 379, content: ，, id: KR3k0015_CHANT_001-bkkpn105}
   - {type: 'tls:seg', offset: 379, content: '', id: KR3k0015_CHANT_001-1a.52}
@@ -339,7 +323,6 @@ markers:
   - {type: 'tls:seg', offset: 517, content: '', id: KR3k0015_CHANT_001-1a.75}
   - {type: punctuation, offset: 523, content: ，, id: KR3k0015_CHANT_001-bkkpn129}
   - {type: 'tls:seg', offset: 523, content: '', id: KR3k0015_CHANT_001-1a.76}
-  - {type: substitution, offset: 526, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4527}}
   - {type: punctuation, offset: 531, content: 。, id: KR3k0015_CHANT_001-bkkpn130}
   - {type: 'tls:seg', offset: 531, content: '', id: KR3k0015_CHANT_001-1a.77}
   - {type: variant, offset: 537, length: 26, content: 九月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀, WYG: 自青而緑及於朱紫也}
@@ -362,4 +345,4 @@ markers:
   - {type: 'tls:seg', offset: 560, content: '', id: KR3k0015_CHANT_001-2a.11}
   - {type: xml-element, offset: 563, content: '', id: KR3k0015_CHANT_001-bkkxmlele6}
   back: []
-hash: sha256:dd0db77ce4b624e1f85395c119884a09a94e6fe1725a08948eddf90234f0e120
+hash: sha256:e7edbac60be3a6647511a3e971044596db70ac0e5c5a444a3245cff4af8461c9
