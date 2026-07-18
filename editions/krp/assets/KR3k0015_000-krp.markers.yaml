@@ -25,6 +25,7 @@ markers:
   - {type: line-break, offset: 11, content: '', id: KR3k0015_WYG_000-1a04}
   - {type: indent, offset: 11, content: 　　　　, id: KR3k0015_krp_000-bkkind4}
   - {type: punctuation, offset: 11, content: (, id: KR3k0015_krp_000-bkkpn1}
+  - {type: voice, offset: 11, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 12, content: /, id: KR3k0015_krp_000-bkkpn2}
   - {type: punctuation, offset: 12, content: ), id: KR3k0015_krp_000-bkkpn3}
   - {type: 'kr:newline', offset: 28, content: '
@@ -204,12 +205,15 @@ markers:
   - {type: line-break, offset: 551, content: '', id: KR3k0015_WYG_000-3a04}
   - {type: indent, offset: 551, content: 　　　　　　　　, id: KR3k0015_krp_000-bkkind36}
   - {type: punctuation, offset: 554, content: (, id: KR3k0015_krp_000-bkkpn4}
+  - {type: voice, offset: 554, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 555, content: /, id: KR3k0015_krp_000-bkkpn5}
   - {type: punctuation, offset: 555, content: ), id: KR3k0015_krp_000-bkkpn6}
   - {type: punctuation, offset: 557, content: (, id: KR3k0015_krp_000-bkkpn7}
+  - {type: voice, offset: 557, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 558, content: /, id: KR3k0015_krp_000-bkkpn8}
   - {type: punctuation, offset: 558, content: ), id: KR3k0015_krp_000-bkkpn9}
   - {type: punctuation, offset: 561, content: (, id: KR3k0015_krp_000-bkkpn10}
+  - {type: voice, offset: 561, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 562, content: /, id: KR3k0015_krp_000-bkkpn11}
   - {type: punctuation, offset: 562, content: ), id: KR3k0015_krp_000-bkkpn12}
   - {type: 'kr:newline', offset: 565, content: '
@@ -220,6 +224,7 @@ markers:
   - {type: indent, offset: 566, content: 　, id: KR3k0015_krp_000-bkkind38}
   - {type: indent, offset: 567, content: 　, id: KR3k0015_krp_000-bkkind39}
   - {type: punctuation, offset: 568, content: (, id: KR3k0015_krp_000-bkkpn13}
+  - {type: voice, offset: 568, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 569, content: /, id: KR3k0015_krp_000-bkkpn14}
   - {type: punctuation, offset: 569, content: ), id: KR3k0015_krp_000-bkkpn15}
   - {type: indent, offset: 570, content: 　, id: KR3k0015_krp_000-bkkind40}
@@ -228,4 +233,4 @@ markers:
 
       ', id: KR3k0015_krp_000-bkkkrnewl41}
   back: []
-hash: sha256:f46a2c9fa3b08b630738d09a60833d598f6a66f4b8d99eaa03bb531de18e098e
+hash: sha256:de00aff70132f004625bbab3d20c39b927233ba010dd5aa236ca44e69983dfed
